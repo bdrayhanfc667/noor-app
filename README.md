@@ -12,9 +12,13 @@ A completely **free** Islamic app with **no ads** — Quran, prayer and daily wo
 - **Duas with audio**
 - **Adhkar checklists** — morning and evening remembrance
 - **Tasbih** — digital counter
+- **Ramadan section** — sehri/iftar times with countdown, roza & taraweeh trackers, zakat calculator
+- **Quran learning (কুরআন শিক্ষা)** — step-by-step lessons from the very beginning, following the Noorani method
+- **In-app updates** — future updates arrive inside the app
+- **Two themes** — green and blue (teal), in the আরও section
 
 ## Download
 
-Get the latest version from the [Releases page](https://github.com/bdrayhanfc667/noor-app/releases/latest) and download the APK.
+Get the latest version from the [Releases page](https://github.com/bdrayhanfc667/noor-app/releases/latest).
 
 Completely free, no ads.
