@@ -16,6 +16,7 @@ A completely **free** Islamic app with **no ads** — Quran, prayer and daily wo
 - **Quran learning (কুরআন শিক্ষা)** — step-by-step lessons from the very beginning, following the Noorani method
 - **In-app updates** — future updates arrive inside the app
 - **Two themes** — green and blue (teal), in the আরও section
+- **Exercise (ব্যায়াম)** — morning & evening routines in the আরও section, 4 gradual levels, picture guide for every exercise, timer and daily streak
 
 ## Download
 
